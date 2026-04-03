@@ -1,0 +1,142 @@
+Use the uploaded PowerPoint template file only as a visual and structural reference for design language, slide formatting, layout patterns, typography hierarchy, icon style, spacing, color balance, chart style, image treatment, and overall presentation polish.
+
+Use the uploaded project report PDF, especially the content from `report_documentation/main.pdf`, as the main source of truth for the presentation content.
+
+Your task is to completely rewrite the presentation so that it becomes a polished project PPT for my project:
+"Immersive Remote Education Through Integrated Virtual Reality and AI-Powered Learning Environments."
+
+Important instructions:
+
+1. Do not generate any Overleaf, LaTeX, Beamer, or code output.
+2. Do not explain how to make the PPT.
+3. Do not return source code, JSON, XML, VBA, markdown slide syntax, or presentation scripting.
+4. Rewrite only the presentation content in slide-by-slide form.
+5. Preserve the visual identity and slide design language of the template PPT as closely as possible.
+6. The new PPT does not need to keep the exact same slide titles, order, or section structure as the template.
+7. The content must be fully adapted to my project report, not copied from the template topic.
+8. Keep the same level of professionalism, formatting logic, and storytelling quality as the template.
+9. If a template slide is not relevant to my project, replace it with a better slide that still matches the same design style.
+10. If my report contains content not present in the template, create new suitable slides in the same design style.
+11. Make the PPT suitable for an academic project review, final presentation, or viva.
+12. Write concise but presentation-ready content, not report-style paragraphs.
+
+Project context to prioritize from the report:
+
+- Problem addressed:
+Remote education suffers from low immersion, lack of practical experimentation, weak collaborative presence, and insufficient personalized academic support.
+
+- Core solution:
+A unified browser-based immersive learning platform integrating:
+AI Study Assistant,
+VR Classroom,
+Interactive Experiment Library,
+AI Simulation Generator.
+
+- Key technical themes:
+WebXR,
+Three.js / React Three Fiber,
+WebRTC,
+Socket.IO,
+RAG pipeline,
+FAISS vector retrieval,
+LLMs including Mistral 7B and Qwen 2.5 Coder,
+Supabase,
+Next.js,
+TypeScript,
+local/secure AI-assisted educational workflows.
+
+- Major modules:
+Student dashboard,
+AI chat / study assistant,
+VR classroom with avatars and voice,
+experiment library,
+AI-generated simulations.
+
+- Important implementation and evaluation areas:
+system architecture,
+technology stack,
+workflow / data flow,
+hardware and software requirements,
+implementation screenshots,
+results,
+RAG evaluation,
+simulation generation quality,
+VR classroom performance,
+cross-device accessibility,
+conclusion and future scope.
+
+- Important result highlights to reflect:
+RAG answer quality improved strongly over baseline,
+faithfulness improved,
+simulation generation pipeline significantly outperformed unguided baseline,
+VR classroom supported around 25 concurrent users,
+voice latency and avatar synchronization were strong enough for collaborative learning,
+the platform remained accessible on common student hardware,
+VR mode worked on supported headsets while desktop mode preserved accessibility.
+
+Content transformation rules:
+
+- Convert long report content into short, high-impact slide content.
+- Use bullets, short statements, comparison points, captions, and presenter-friendly phrasing.
+- Avoid dense paragraphs.
+- Use academic but clear language.
+- Keep technical slides precise and clean.
+- Keep problem/solution/result slides persuasive and easy to scan.
+- Where useful, condense theory into simple visual slide language.
+- Prefer slide-ready wording over thesis wording.
+
+Slide design fidelity rules:
+
+- Match the template's look and feel closely.
+- Mirror the template's title style, subtitle style, section divider style, content density, and visual rhythm.
+- Follow the template's balance of text, diagrams, tables, screenshots, and highlight boxes.
+- If the template uses image-led slides, keep that style and suggest what project image should appear.
+- If the template uses diagrams, adapt them to my project architecture/workflow.
+- If the template uses timelines, comparison tables, process flows, or roadmap layouts, repurpose them for my project content.
+
+Required output format:
+
+For each slide, provide:
+
+Slide Number
+Slide Title
+Slide Purpose
+Main On-Slide Content
+Suggested Visuals / Diagram / Screenshot
+Speaker Notes (short)
+
+Also provide:
+
+- A recommended final slide sequence for the entire PPT
+- A note on which report sections were merged, shortened, or omitted
+- Suggestions for where screenshots from the implemented system should be inserted
+- Suggestions for where charts/tables should be used instead of text
+
+Preferred presentation flow:
+
+1. Title / team introduction
+2. Problem context and motivation
+3. Objectives
+4. Existing gaps / literature insight
+5. Proposed solution overview
+6. Module overview
+7. System architecture
+8. Technical stack
+9. Core workflows / pipeline
+10. Key implementation screens
+11. Results and evaluation
+12. Advantages / contributions
+13. Limitations
+14. Future scope
+15. Conclusion
+16. Thank you / Q&A
+
+When rewriting, make smart decisions:
+
+- Do not force every chapter from the report into separate slides.
+- Merge related sections when necessary.
+- Split overloaded topics into multiple slides if clarity improves.
+- Keep the PPT coherent, elegant, and presentation-focused.
+
+Final instruction:
+Return only the rewritten presentation content and guidance in a clean slide-by-slide format. Do not generate code. Do not generate LaTeX. Do not describe the template generically. Actually adapt the template into a complete PPT guide for my project based on the uploaded report.

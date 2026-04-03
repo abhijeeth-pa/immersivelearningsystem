@@ -1,0 +1,60 @@
+[bdd3b740-a142-4de9-a9f5-2e2df6a79401 | page all]
+q1. define web analytics answer: web analytics is the process of collecting, measuring, analyzing, and reporting data about how users interact with a website or mobile application. it records user behavior such as pageviews, navigation paths, time spent, traffic sources, and conversions, and then transforms this data into insights. it achieve business like higher traffic, sales, and roi. goals q2. explain model for analysis with a neat diagram answer: the model of analysis combines qualitative u
+
+[1a60e33d-3603-4e79-9a3b-d2a50a3e382c | page all]
+ explain model for analysis with a neat diagram answer: the model of analysis combines qualitative ux research (why users behave a certain way) with quantitative web analytics data (what users actually do at scale) ux research small sample studies (usability testing, interviews). web analytics large-scale data (thousands of visitors) . combined power ux identifies problems, analytics shows how widespread they are example: usability test 5/10 users clicked wrong link. web analytics 63% of real us
+
+[34b20755-cf45-4870-b78f-f5e7d2d8409c | page all]
+espread they are example: usability test 5/10 users clicked wrong link. web analytics 63% of real users do the same confirms problem at scale user research (why) web analytics (what) model of analysis deeper insights + stronger evidence q3. explain the importance of user experience research in web analytics answer: ux research focuses on usability; usefulness, and satisfaction. it helps answer why users behave in a certain way. web analytics alone tells only what happened, not why. by combining 
+
+[2f99415d-1bdb-4972-a0e5-15f0989f1a07 | page all]
+ users behave in a certain way. web analytics alone tells only what happened, not why. by combining both: analytics quantifies user problems observed in ux testing: ux provides meaning and explanation for the numbers in analytics. together; they form a perfect fit to improve design and prove issues to stakeholders. q4. explain the role of context matters in web analytics answer: numbers alone can mislead without context. example: a page shows high pageviews but very low time spent. without conte
+
+[e7588d69-1ae7-4a8a-8a0f-405ede5d9531 | page all]
+mislead without context. example: a page shows high pageviews but very low time spent. without context might assume content is poor. with context users actually click the page by mistake due to misleading link and leave quickly. hence, context ensures correct interpretation of data and prevents wrong conclusions. q5. describe showcasing the work in web analytics answer: showcasing means presenting findings clearly to stakeholders using analytics data. numbers add credibility to usability issues.
+
+[523b846c-9ec9-4aed-9968-6a4520a540da | page all]
+ findings clearly to stakeholders using analytics data. numbers add credibility to usability issues. helps in convincing management to approve design changes. example: instead of saying "users are confused" , show evidence: "63% of users clicked the wrong link, and this page has the lowest average time spent.:' q6. explain contradicting data in web analytics answer: sometimes data appears confusing or contradictory. example: a page has high visits but low time spent seems wrong. ux testing may r
+
+[64175370-e8f7-4c25-b985-0ab0c08b3b52 | page all]
+g or contradictory. example: a page has high visits but low time spent seems wrong. ux testing may reveal the reason (misleading link, users bounce quickly) . contradictions highlight the limits of analytics alone and the need to combine with ux insights. q7.a sudden traffic spike appears in analytics. using context, how would you evaluate whether this is positive or misleading? answer: to evaluate a traffic spike: 1 check traffic source: did it come from a trusted site or spam/bots? 2 look at e
+
+[5fb4f310-dcc2-41b5-9603-48e8406b5016 | page all]
+e a traffic spike: 1 check traffic source: did it come from a trusted site or spam/bots? 2 look at engagement: if bounce rate is high and time on site is very low misleading spike. 3 analyze conversions: if new visitors are converting (buying/registering) positive. 4 compare with past trends: see if it matches seasonal events, promotions, or campaigns. conclusion: only by adding context (source, quality; purpose) can we decide if the spike is truly positive or just misleading: unit ii working of
+
+[e98d48d6-7964-40b3-98b0-74198a04a2c1 | page all]
+uality; purpose) can we decide if the spike is truly positive or just misleading: unit ii working of web analytics q1. define page tagging and its role in web analytics answer: page tagging is a method where a small javascript code is added to each webpage. when the page loads, the sends data (url, time, referrer; browser; ip, device details) to the analytics tool. tag cookie is stored on the user's device to track whether the visitor is new or returning. role in web analytics: captures detailed
+
+[fdbed3e5-86b3-4431-8d48-2f84e28a36f9 | page all]
+'s device to track whether the visitor is new or returning. role in web analytics: captures detailed user interaction. easy to set up (e.g., google analytics). helps in tracking user journeys, device usage, and conversions. limitation: doesn't work if javascript is disabled or blocked. answer: aspect web analytics google analytics includes multiple tools (omniture, webtrends, awstats, etc. ) google analytics is the most widely used tool. tools provides predefined reports, dashboards, and integra
+
+[2ee68133-69f2-4331-8b91-62ffde58fc75 | page all]
+e analytics is the most widely used tool. tools provides predefined reports, dashboards, and integrations. customization can be customized based on tools and methods. q3. in google analytics, how would you investigate a sudden drop in traffic? answer: steps to investigate: 1 check tracking code: ensure ga tracking code is present and firing correctly. 2 compare date ranges: see if drop is seasonal or linked to holidays/events. 3 traffic sources: identify if drop is from organic, referral, social
+
+[93135ba2-ccae-4d22-9915-bbf9421e0463 | page all]
+ or linked to holidays/events. 3 traffic sources: identify if drop is from organic, referral, social, or paid traffic. 4 technical issues: check server downtime, broken links, or site errors 5 external factors: changes in google search ranking, ad campaigns stopped, or competitor activity: q4. how can file analysis assist in detecting malicious or automated traffic? answer: log log files record every server request, including from bots, crawlers, or malicious scripts. analysis can reveal: unusua
+
+[bc5a083c-d0fd-46d1-aad1-ee899b164c65 | page all]
+ery server request, including from bots, crawlers, or malicious scripts. analysis can reveal: unusual traffic spikes from the same ip. excessive requests in short time (ddos attacks) . suspicious patterns (e.g., crawling hidden directories) since it doesn't rely on javascript, log file analysis also detects non-human traffic that page tagging might miss. q5. differentiate between metrics and dimensions in google analytics answer: metrics (numbers): quantitative measurements of behavior. example:
+
+[51d7fb5a-dbe6-422f-be68-7d83440ac0fb | page all]
+sions in google analytics answer: metrics (numbers): quantitative measurements of behavior. example: pageviews, bounce rate, conversion rate, session duration:. dimensions (categories): qualitative attributes used to group metrics. example: browser type, device (mobile/desktop) location, page url combined example: metric = pageviews dimension page url together pageviews per page. q6. explain the importance of web analytics answer: provides real evidence of user behavior (beyond guesswork). helps
+
+[3ac3210f-3195-4b72-a03c-5996d3315666 | page all]
+mportance of web analytics answer: provides real evidence of user behavior (beyond guesswork). helps improve customer experience (personalization; faster navigation). supports marketing decisions (which campaigns work, roi analysis). identifies top products/services customers are most likely to buy: enables seo optimization by analyzing keywords and referral sources. guides geographic and demographic targeting. increases profitability and roi by reducing wasted marketing spend. q7. explain the p
+
+[32e73b6b-2595-4230-982f-1ff93c05d3e7 | page all]
+hic targeting. increases profitability and roi by reducing wasted marketing spend. q7. explain the process of web analytics answer: 1 set goals decide business objectives (e.g., increase sales, reduce bounce rate) 2 collect data use tools (google analytics, files) . log 3 process data convert raw data into structured reports. 4 identify kpis metrics (traffic, bounce rate, conversions). key 5 develop strategy use insights to plan improvements (seo, content, campaigns). experiment /test a/b testin
+
+[3a402518-397d-4c4e-bb12-10e1993fa36e | page all]
+op strategy use insights to plan improvements (seo, content, campaigns). experiment /test a/b testing, campaigns, design changes. 7 review & repeat continuously monitor and refine. q8. write a note on bounce rate answer: definition: bounce rate is the percentage of visitors who land on a page and leave without interacting further or visiting another page. formula: bounce rate-single-page sessionstotal sessionsxlooltext{bounce rate} = |frac{ltext{single-page sessions} itext{total sessions}} |time
+
+[a4581add-1907-47d3-bc91-7bded2cbccbc | page all]
+otal sessionsxlooltext{bounce rate} = |frac{ltext{single-page sessions} itext{total sessions}} |times 1oobounce rate-total sessionssingle-page sessionsx10o interpretation: high bounce rate = users didn't find what wanted (bad sign for engagement). they low bounce rate = users explored multiple pages (good sign). exceptions: sometimes high bounce rate is fine (e.g., a contact info page where users just wanted phone number). aspect web analytics google analytics general concept of analyzing user b
+
+[728e4339-55ff-4edb-9074-7246208fceb8 | page all]
+just wanted phone number). aspect web analytics google analytics general concept of analyzing user behavior on specific tool (by google) to perform websites/apps. web analytics. definition covers both on-site (log files, page tagging) and scope off-site (seo, competitors). focuses mainly on on-site analytics using page tagging. aspect web analytics google analytics definition general concept of analyzing user behavior on specific tool (by google) to perform websites/apps. web analytics. focuses 
+
+[9b7b01e5-7601-420d-a61a-304b3da023ea | page all]
+alyzing user behavior on specific tool (by google) to perform websites/apps. web analytics. focuses mainly on on-site analytics using page tagging. covers both on-site (log files, page tagging) and scope off-site (seo, competitors).
+
